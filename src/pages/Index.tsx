@@ -10,12 +10,6 @@ const sermons = [
   { title: "Walking in Grace", speaker: "Pastor David Miller", date: "Feb 23, 2026", series: "Grace Unlimited" },
 ];
 
-const events = [
-  { title: "Easter Sunday Celebration", date: "Apr 5, 2026", time: "9:00 AM & 11:00 AM", description: "Join us for a special Easter celebration with worship, message, and activities for the whole family." },
-  { title: "Community BBQ", date: "Mar 21, 2026", time: "12:00 PM", description: "A free outdoor BBQ for the whole neighborhood. Bring your friends and family!" },
-  { title: "Women's Bible Study", date: "Every Tuesday", time: "10:00 AM", description: "A weekly study through the book of Philippians. All women welcome." },
-];
-
 const Index = () => {
   return (
     <div>
@@ -106,27 +100,6 @@ const Index = () => {
       </section>
 
 
-
-
-      {/* Upcoming Events */}
-      <section className="container py-20">
-        <div className="mb-10 text-center">
-          <p className="mb-2 font-heading text-sm font-semibold uppercase tracking-wider text-accent">What's Happening</p>
-          <h2 className="font-heading text-4xl font-bold">Upcoming Events</h2>
-        </div>
-        <div className="grid gap-6 md:grid-cols-3">
-          {events.map((event, i) => (
-            <div key={i} className="rounded-2xl border border-border bg-card p-6 transition-all duration-300 hover:shadow-md">
-              <div className="mb-3 inline-block rounded-lg bg-accent/10 px-3 py-1 text-xs font-semibold text-accent">
-                {event.date}
-              </div>
-              <h3 className="font-heading text-lg font-semibold">{event.title}</h3>
-              <p className="mt-1 text-sm font-medium text-primary">{event.time}</p>
-              <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{event.description}</p>
-            </div>
-          ))}
-        </div>
-      </section>
 
       {/* CTA Banner */}
       <section className="bg-primary">
