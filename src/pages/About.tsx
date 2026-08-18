@@ -70,10 +70,10 @@ const About = () => {
   return (
     <div>
       {/* Header */}
-      <section className="bg-primary py-20">
+      <section className="border-b border-border bg-card py-20">
         <div className="container text-center">
-          <h1 className="font-heading text-5xl font-extrabold text-primary-foreground">About Us</h1>
-          <p className="mx-auto mt-4 max-w-xl text-primary-foreground/80">
+          <h1 className="font-heading text-5xl font-extrabold uppercase tracking-tight text-foreground">About Us</h1>
+          <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
             Get to know the heart behind Nations To Light Ministries.
           </p>
         </div>

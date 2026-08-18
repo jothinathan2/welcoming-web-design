@@ -4,10 +4,10 @@ import { Heart, ShieldCheck, Lock } from "lucide-react";
 const Give = () => {
   return (
     <div>
-      <section className="bg-primary py-20">
+      <section className="border-b border-border bg-card py-20">
         <div className="container text-center">
-          <h1 className="font-heading text-5xl font-extrabold text-primary-foreground">Online Giving</h1>
-          <p className="mx-auto mt-4 max-w-xl text-primary-foreground/80">
+          <h1 className="font-heading text-5xl font-extrabold uppercase tracking-tight text-foreground">Online Giving</h1>
+          <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
             Your generosity makes a difference in our community and beyond.
           </p>
         </div>
