@@ -10,15 +10,15 @@ const Index = () => {
       {/* Hero */}
       <section className="relative flex min-h-[85vh] items-center justify-center overflow-hidden">
         <img src={heroImage} alt="Church sanctuary with warm wood beams and natural light" className="absolute inset-0 h-full w-full object-cover" />
-        <div className="absolute inset-0 bg-foreground/60" />
+        <div className="absolute inset-0 bg-background/75" />
         <div className="relative z-10 container text-center">
-          <p className="mb-4 font-heading text-sm font-semibold uppercase tracking-[0.2em] text-primary-foreground/80 animate-fade-in">
+          <p className="mb-4 font-heading text-sm font-semibold uppercase tracking-[0.2em] text-primary animate-fade-in">
             Welcome to Nations To Light Ministries
           </p>
-          <h1 className="font-heading text-5xl font-extrabold leading-tight text-primary-foreground md:text-7xl animate-fade-in" style={{ animationDelay: "0.1s" }}>
+          <h1 className="font-heading text-5xl font-extrabold leading-tight text-foreground md:text-7xl animate-fade-in" style={{ animationDelay: "0.1s" }}>
             You Belong Here
           </h1>
-          <p className="mx-auto mt-6 max-w-2xl text-lg text-primary-foreground/85 animate-fade-in" style={{ animationDelay: "0.2s" }}>
+          <p className="mx-auto mt-6 max-w-2xl text-lg text-foreground/85 animate-fade-in" style={{ animationDelay: "0.2s" }}>
             No matter where you are on your journey, you're welcome here. Come as you are and experience the love of a community that cares.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4 animate-fade-in" style={{ animationDelay: "0.3s" }}>
