@@ -7,7 +7,7 @@ import Layout from "./components/Layout";
 import Index from "./pages/Index";
 import About from "./pages/About";
 import Ministries from "./pages/Ministries";
-import Sermons from "./pages/Sermons";
+import Contact from "./pages/Contact";
 import Contact from "./pages/Contact";
 import Give from "./pages/Give";
 import NotFound from "./pages/NotFound";
@@ -25,7 +25,7 @@ const App = () => (
             <Route path="/" element={<Index />} />
             <Route path="/about" element={<About />} />
             <Route path="/ministries" element={<Ministries />} />
-            <Route path="/sermons" element={<Sermons />} />
+            <Route path="/contact" element={<Contact />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/give" element={<Give />} />
           </Route>
