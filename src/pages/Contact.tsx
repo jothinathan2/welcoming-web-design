@@ -69,6 +69,30 @@ const Contact = () => {
               </div>
             </div>
 
+            <div className="mt-8">
+              <h3 className="font-heading font-semibold mb-3">Connect With Us</h3>
+              <div className="flex items-center gap-3">
+                <a
+                  href="https://www.instagram.com/joshva_blesson?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex h-10 w-10 items-center justify-center rounded-xl bg-muted hover:bg-primary hover:text-primary-foreground transition-colors"
+                  aria-label="Instagram"
+                >
+                  <Instagram size={20} />
+                </a>
+                <a
+                  href="https://youtube.com/@joshvablesson5256?si=E3WyLegonoC8KlOb"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex h-10 w-10 items-center justify-center rounded-xl bg-muted hover:bg-primary hover:text-primary-foreground transition-colors"
+                  aria-label="YouTube"
+                >
+                  <Youtube size={20} />
+                </a>
+              </div>
+            </div>
+
             {/* Map */}
             <div className="mt-8 overflow-hidden rounded-2xl border border-border">
               <iframe
