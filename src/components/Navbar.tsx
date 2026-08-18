@@ -7,7 +7,6 @@ const navLinks = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About" },
   { to: "/ministries", label: "Ministries" },
-  { to: "/sermons", label: "Sermons" },
   { to: "/contact", label: "Contact" },
   { to: "/give", label: "Give" },
 ];

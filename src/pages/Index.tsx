@@ -1,14 +1,8 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Clock, MapPin, Play, Calendar, ArrowRight } from "lucide-react";
+import { Clock, MapPin, Calendar, ArrowRight } from "lucide-react";
 import heroImage from "@/assets/hero-church.jpg";
 import communityImage from "@/assets/community.jpg";
-
-const sermons = [
-  { title: "Finding Peace in the Storm", speaker: "Pastor David Miller", date: "Mar 9, 2026", series: "Unshakeable Faith" },
-  { title: "The Power of Community", speaker: "Pastor Sarah Johnson", date: "Mar 2, 2026", series: "Better Together" },
-  { title: "Walking in Grace", speaker: "Pastor David Miller", date: "Feb 23, 2026", series: "Grace Unlimited" },
-];
 
 const Index = () => {
   return (
@@ -30,9 +24,6 @@ const Index = () => {
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4 animate-fade-in" style={{ animationDelay: "0.3s" }}>
             <Button variant="hero" size="xl" asChild>
               <Link to="/contact">Plan Your Visit</Link>
-            </Button>
-            <Button variant="outline" size="xl" className="border-primary-foreground/30 text-primary-foreground bg-primary-foreground/10 hover:bg-primary-foreground/20 hover:text-primary-foreground" asChild>
-              <Link to="/sermons"><Play size={18} /> Watch Online</Link>
             </Button>
           </div>
         </div>
