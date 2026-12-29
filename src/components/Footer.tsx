@@ -24,6 +24,7 @@ const Footer = () => {
               {[
                 { to: "/about", label: "About Us" },
                 { to: "/ministries", label: "Ministries" },
+                { to: "/prayer-requests", label: "Prayer Requests" },
                 { to: "/give", label: "Online Giving" },
               ].map((link) => (
                 <Link key={link.to} to={link.to} className="text-sm text-muted-foreground hover:text-primary transition-colors">

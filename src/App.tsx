@@ -9,6 +9,7 @@ import About from "./pages/About";
 import Ministries from "./pages/Ministries";
 import Contact from "./pages/Contact";
 import Give from "./pages/Give";
+import PrayerRequests from "./pages/PrayerRequests";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -26,6 +27,7 @@ const App = () => (
             <Route path="/ministries" element={<Ministries />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/give" element={<Give />} />
+            <Route path="/prayer-requests" element={<PrayerRequests />} />
           </Route>
           <Route path="*" element={<NotFound />} />
         </Routes>

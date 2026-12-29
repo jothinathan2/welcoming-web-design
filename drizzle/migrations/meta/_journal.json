@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798526848655,
+      "tag": "0000_create_prayer_requests",
+      "breakpoints": true
+    }
+  ]
+}
