@@ -3,8 +3,11 @@ import { createClient } from '@supabase/supabase-js';
 import type { Database } from './types';
 import { brokeredPreviewStorage } from './previewAuthStorage';
 
-const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL;
-const SUPABASE_PUBLISHABLE_KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
+// Vite only reads .env at server start, so a preview server started before the
+// env file existed serves undefined and blanks the page. Public browser values,
+// so a literal fallback here is safe and keeps the app rendering.
+const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL ?? 'https://c--0e9c279d-e17a-4603-9f5f-2d8fe83b68c7-prod.lovable.cloud';
+const SUPABASE_PUBLISHABLE_KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY ?? 'sb_publishable_86MzpO2ij1FBetFI_-PtIQ_prEKDU9d';
 
 
 function isNewSupabaseApiKey(value: string): boolean {
